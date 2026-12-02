@@ -1,0 +1,45 @@
+﻿{
+  "ok": true,
+  "device": "AMD Radeon RX 9070 XT",
+  "train_sequences": 2852,
+  "val_sequences": 2408,
+  "test_sequences": 1688,
+  "train_walk": 1652,
+  "train_run": 1200,
+  "best_epoch": 1,
+  "best_val": {
+    "acc": 0.8637873754152824,
+    "precision_run": 0.9290263876251137,
+    "recall_run": 0.8033044846577498,
+    "f1_run": 0.8616033755274263,
+    "n": 2408,
+    "confusion": [
+      [
+        1059,
+        78
+      ],
+      [
+        250,
+        1021
+      ]
+    ]
+  },
+  "test": {
+    "acc": 0.7523696682464455,
+    "precision_run": 0.5684803001876173,
+    "recall_run": 0.6171079429735234,
+    "f1_run": 0.5917968750000001,
+    "n": 1688,
+    "confusion": [
+      [
+        967,
+        230
+      ],
+      [
+        188,
+        303
+      ]
+    ]
+  },
+  "weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_best.pt"
+}

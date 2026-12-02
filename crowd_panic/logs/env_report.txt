@@ -1,0 +1,27 @@
+﻿人群逃窜检测 - 环境与 ROCm 验证
+时间（Asia/Shanghai）：2026-11-28 19:33:51
+OS: Microsoft Windows 11 专业版 10.0.26200
+CPU: AMD Ryzen 7 9700X 8-Core Processor             
+GPU:
+AMD Radeon(TM) Graphics | Driver=32.0.21045.29003 | PNP=PCI\VEN_1002&DEV_13C0&SUBSYS_7E101462&REV_C5\4&186EE864&0&0041
+AMD Radeon RX 9070 XT | Driver=32.0.32029.2010 | PNP=PCI\VEN_1002&DEV_7550&SUBSYS_00311EFE&REV_C0\6&C73C95&0&00000009
+
+----- verify_gpu.py -----
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "torch": "2.15.0+rocm10.2.0",
+  "hip": "7.17.26434",
+  "cuda_is_available": true,
+  "device_count": 2,
+  "device_names": [
+    "AMD Radeon(TM) Graphics",
+    "AMD Radeon RX 9070 XT"
+  ],
+  "selected_index": 1,
+  "selected_name": "AMD Radeon RX 9070 XT",
+  "matmul_sum": 209317.34375,
+  "matmul_seconds": 0.11491139999998268,
+  "result_device": "cuda:1",
+  "ok": true,
+  "note": "Real 2048x2048 matmul on selected GPU, not just a device listing."
+}

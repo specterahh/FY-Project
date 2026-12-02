@@ -1,0 +1,10 @@
+{
+  "backend": "onnxruntime",
+  "device": "dml",
+  "providers": [
+    "DmlExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "mode": "balanced",
+  "model": "RTMO-m"
+}

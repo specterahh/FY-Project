@@ -1,0 +1,15 @@
+{
+  "files": 79,
+  "sequences": 7352,
+  "by_split_action": {
+    "('test', 'run')": 491,
+    "('test', 'none')": 98,
+    "('test', 'walk')": 1197,
+    "('train', 'run')": 1200,
+    "('train', 'none')": 306,
+    "('train', 'walk')": 1652,
+    "('val', 'run')": 1271,
+    "('val', 'none')": 0,
+    "('val', 'walk')": 1137
+  }
+}

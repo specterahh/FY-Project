@@ -1,0 +1,634 @@
+[
+  {
+    "clip_id": "umn_01_lawn_walk",
+    "n_frames": 469,
+    "n_records": 3442,
+    "n_tracks": 47,
+    "max_people": 17,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_01_lawn_flee",
+    "n_frames": 126,
+    "n_records": 389,
+    "n_tracks": 59,
+    "max_people": 13,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_02_lawn_walk",
+    "n_frames": 650,
+    "n_records": 4375,
+    "n_tracks": 53,
+    "max_people": 17,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_02_lawn_flee",
+    "n_frames": 148,
+    "n_records": 392,
+    "n_tracks": 45,
+    "max_people": 16,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_03_indoor_walk",
+    "n_frames": 288,
+    "n_records": 1660,
+    "n_tracks": 31,
+    "max_people": 14,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_03_indoor_flee",
+    "n_frames": 231,
+    "n_records": 496,
+    "n_tracks": 44,
+    "max_people": 14,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_04_indoor_walk",
+    "n_frames": 548,
+    "n_records": 3210,
+    "n_tracks": 49,
+    "max_people": 15,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_04_indoor_flee",
+    "n_frames": 107,
+    "n_records": 409,
+    "n_tracks": 23,
+    "max_people": 16,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_05_indoor_walk",
+    "n_frames": 477,
+    "n_records": 2582,
+    "n_tracks": 39,
+    "max_people": 15,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_05_indoor_flee",
+    "n_frames": 262,
+    "n_records": 367,
+    "n_tracks": 28,
+    "max_people": 10,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_06_indoor_walk",
+    "n_frames": 435,
+    "n_records": 2681,
+    "n_tracks": 34,
+    "max_people": 16,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_06_indoor_flee",
+    "n_frames": 114,
+    "n_records": 307,
+    "n_tracks": 19,
+    "max_people": 13,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_07_indoor_walk",
+    "n_frames": 719,
+    "n_records": 4838,
+    "n_tracks": 76,
+    "max_people": 20,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_07_indoor_flee",
+    "n_frames": 146,
+    "n_records": 423,
+    "n_tracks": 45,
+    "max_people": 15,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_08_indoor_walk",
+    "n_frames": 439,
+    "n_records": 2805,
+    "n_tracks": 36,
+    "max_people": 16,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_08_indoor_flee",
+    "n_frames": 198,
+    "n_records": 314,
+    "n_tracks": 27,
+    "max_people": 14,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_09_plaza_walk",
+    "n_frames": 536,
+    "n_records": 2513,
+    "n_tracks": 89,
+    "max_people": 13,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_09_plaza_flee",
+    "n_frames": 92,
+    "n_records": 136,
+    "n_tracks": 34,
+    "max_people": 7,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_10_plaza_walk",
+    "n_frames": 555,
+    "n_records": 3034,
+    "n_tracks": 113,
+    "max_people": 16,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_10_plaza_flee",
+    "n_frames": 92,
+    "n_records": 173,
+    "n_tracks": 39,
+    "max_people": 13,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_11_plaza_walk",
+    "n_frames": 702,
+    "n_records": 5250,
+    "n_tracks": 73,
+    "max_people": 19,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "umn_11_plaza_flee",
+    "n_frames": 75,
+    "n_records": 209,
+    "n_tracks": 34,
+    "max_people": 12,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "pexels_14569532_single_walk",
+    "n_frames": 282,
+    "n_records": 151,
+    "n_tracks": 2,
+    "max_people": 2,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "pexels_6281850_pair_run",
+    "n_frames": 321,
+    "n_records": 325,
+    "n_tracks": 5,
+    "max_people": 3,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "pexels_6429455_pair_run",
+    "n_frames": 150,
+    "n_records": 141,
+    "n_tracks": 3,
+    "max_people": 3,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "pexels_7252270_single_walk",
+    "n_frames": 266,
+    "n_records": 133,
+    "n_tracks": 1,
+    "max_people": 1,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "pexels_7651615_single_hurry",
+    "n_frames": 324,
+    "n_records": 254,
+    "n_tracks": 7,
+    "max_people": 4,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "pexels_7651686_single_walk",
+    "n_frames": 232,
+    "n_records": 94,
+    "n_tracks": 3,
+    "max_people": 3,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "pexels_7652109_single_walk",
+    "n_frames": 318,
+    "n_records": 222,
+    "n_tracks": 6,
+    "max_people": 3,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "pexels_8439428_group_flee",
+    "n_frames": 413,
+    "n_records": 475,
+    "n_tracks": 8,
+    "max_people": 5,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "pexels_8935555_group_flee",
+    "n_frames": 194,
+    "n_records": 187,
+    "n_tracks": 7,
+    "max_people": 3,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2003WestWarwickFireNightclub",
+    "n_frames": 480,
+    "n_records": 167,
+    "n_tracks": 32,
+    "max_people": 7,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2009EdinburghFireNightclub",
+    "n_frames": 480,
+    "n_records": 206,
+    "n_tracks": 103,
+    "max_people": 9,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2010USAHighSchoolFireAlarm",
+    "n_frames": 480,
+    "n_records": 431,
+    "n_tracks": 9,
+    "max_people": 3,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2011NorthamptonNightclubEvacuationCrush",
+    "n_frames": 480,
+    "n_records": 1987,
+    "n_tracks": 83,
+    "max_people": 22,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2012NewYorkCitySubwayEvacuation",
+    "n_frames": 480,
+    "n_records": 1662,
+    "n_tracks": 124,
+    "max_people": 13,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2012VancouverHotelroomAlarm",
+    "n_frames": 480,
+    "n_records": 14,
+    "n_tracks": 4,
+    "max_people": 1,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2013AucklandAirportEvacuation",
+    "n_frames": 480,
+    "n_records": 1155,
+    "n_tracks": 216,
+    "max_people": 13,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2013MoscowSubwayEvacuationFireSmoke",
+    "n_frames": 480,
+    "n_records": 327,
+    "n_tracks": 51,
+    "max_people": 6,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2013NewYorkCitySubwayEvacuation",
+    "n_frames": 480,
+    "n_records": 1107,
+    "n_tracks": 95,
+    "max_people": 10,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2013PalmBeachMiddleSchoolEvacuationAlarmDuringConcert",
+    "n_frames": 480,
+    "n_records": 6783,
+    "n_tracks": 67,
+    "max_people": 33,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2013SantaMariaFireNightclubKiss",
+    "n_frames": 480,
+    "n_records": 538,
+    "n_tracks": 40,
+    "max_people": 6,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2014HoustonFireRetailShop",
+    "n_frames": 480,
+    "n_records": 544,
+    "n_tracks": 60,
+    "max_people": 6,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2014SanJoseAirportEvacuation",
+    "n_frames": 480,
+    "n_records": 884,
+    "n_tracks": 125,
+    "max_people": 7,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2014TelAvivAirportEvacuationBombAlarm",
+    "n_frames": 480,
+    "n_records": 2761,
+    "n_tracks": 228,
+    "max_people": 20,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2014TennesseeUniversityFireAlarmEvacuation",
+    "n_frames": 480,
+    "n_records": 161,
+    "n_tracks": 36,
+    "max_people": 3,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2014TorontoSubwayEvacuation",
+    "n_frames": 480,
+    "n_records": 815,
+    "n_tracks": 96,
+    "max_people": 10,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2016ChurchFireAlarm",
+    "n_frames": 480,
+    "n_records": 204,
+    "n_tracks": 73,
+    "max_people": 5,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2016LondonUndergroundTrainEvacuation",
+    "n_frames": 480,
+    "n_records": 1834,
+    "n_tracks": 86,
+    "max_people": 18,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2017CollegeAlarm",
+    "n_frames": 480,
+    "n_records": 504,
+    "n_tracks": 122,
+    "max_people": 12,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2017LondonFireBuilding",
+    "n_frames": 480,
+    "n_records": 295,
+    "n_tracks": 27,
+    "max_people": 7,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2017NewYorkEvacuationPennStation",
+    "n_frames": 480,
+    "n_records": 2221,
+    "n_tracks": 219,
+    "max_people": 15,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2017OttawaIkeaEvacuationAlarm",
+    "n_frames": 480,
+    "n_records": 1058,
+    "n_tracks": 100,
+    "max_people": 8,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "figshare_2017StratfordFireShoppingCentre",
+    "n_frames": 480,
+    "n_records": 565,
+    "n_tracks": 117,
+    "max_people": 12,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_13008039-hd_1920_1080_24fps",
+    "n_frames": 480,
+    "n_records": 10,
+    "n_tracks": 2,
+    "max_people": 1,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_1509536-uhd_3840_2160_30fps",
+    "n_frames": 480,
+    "n_records": 42,
+    "n_tracks": 6,
+    "max_people": 2,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_19217899-uhd_3840_2160_30fps",
+    "n_frames": 178,
+    "n_records": 0,
+    "n_tracks": 0,
+    "max_people": 0,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_20837-312432073_medium",
+    "n_frames": 207,
+    "n_records": 0,
+    "n_tracks": 0,
+    "max_people": 0,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_27091-361827476",
+    "n_frames": 311,
+    "n_records": 1465,
+    "n_tracks": 43,
+    "max_people": 12,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_345054_medium",
+    "n_frames": 480,
+    "n_records": 0,
+    "n_tracks": 0,
+    "max_people": 0,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_40818-426939516_medium",
+    "n_frames": 387,
+    "n_records": 691,
+    "n_tracks": 31,
+    "max_people": 9,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_4500262-hd_1920_1080_24fps",
+    "n_frames": 480,
+    "n_records": 24,
+    "n_tracks": 9,
+    "max_people": 1,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_46282-446732337_medium",
+    "n_frames": 172,
+    "n_records": 500,
+    "n_tracks": 41,
+    "max_people": 10,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_4723-179738625_medium",
+    "n_frames": 343,
+    "n_records": 188,
+    "n_tracks": 19,
+    "max_people": 4,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_5203510-hd_1920_1080_30fps",
+    "n_frames": 110,
+    "n_records": 4,
+    "n_tracks": 3,
+    "max_people": 2,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_5372868-uhd_4096_2160_25fps",
+    "n_frames": 480,
+    "n_records": 253,
+    "n_tracks": 3,
+    "max_people": 2,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_5971054-uhd_4096_2160_25fps",
+    "n_frames": 480,
+    "n_records": 56,
+    "n_tracks": 3,
+    "max_people": 2,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_73531-548642354_medium",
+    "n_frames": 480,
+    "n_records": 560,
+    "n_tracks": 7,
+    "max_people": 4,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_7652208-uhd_2160_3840_30fps",
+    "n_frames": 332,
+    "n_records": 279,
+    "n_tracks": 7,
+    "max_people": 3,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_846-140823862_medium",
+    "n_frames": 312,
+    "n_records": 3,
+    "n_tracks": 2,
+    "max_people": 1,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "hallway_85344-590746461_medium",
+    "n_frames": 316,
+    "n_records": 177,
+    "n_tracks": 5,
+    "max_people": 3,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "wiki_Aglomeraci\u00f3n_y_desorden_en_el_Simulacro_Nacional_Multipeligro_FDCP-UNMSM",
+    "n_frames": 480,
+    "n_records": 2029,
+    "n_tracks": 182,
+    "max_people": 14,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "wiki_Alumnado_evacuando_la_FDCP",
+    "n_frames": 480,
+    "n_records": 512,
+    "n_tracks": 74,
+    "max_people": 7,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "wiki_Estudiantes_obstruyen_la_ruta_de_evacuaci\u00f3n_en_el_Simulacro_Nacional_Multipeligr",
+    "n_frames": 480,
+    "n_records": 1069,
+    "n_tracks": 144,
+    "max_people": 10,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "wiki_Evacuaci\u00f3n_de_los_alumnos",
+    "n_frames": 480,
+    "n_records": 1122,
+    "n_tracks": 175,
+    "max_people": 11,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "wiki_Evacuaci\u00f3n_de_los_alumnos_de_la_Facultad_de_Derecho_y_Ciencias_Pol\u00edticas_UNMSM_e",
+    "n_frames": 480,
+    "n_records": 891,
+    "n_tracks": 152,
+    "max_people": 9,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "wiki_Evacuaci\u00f3n_del_aula_311_FDCP_",
+    "n_frames": 480,
+    "n_records": 3012,
+    "n_tracks": 136,
+    "max_people": 18,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "wiki_Instante_uno_del_simulacro_en_la_FDCP_en_la_UNMSM",
+    "n_frames": 480,
+    "n_records": 1947,
+    "n_tracks": 189,
+    "max_people": 19,
+    "n_sequences": 0
+  },
+  {
+    "clip_id": "wiki_La_presencia_de_Defensa_Civil_de_UNMSM_en_el_simulacro_2024",
+    "n_frames": 391,
+    "n_records": 505,
+    "n_tracks": 64,
+    "max_people": 6,
+    "n_sequences": 0
+  }
+]

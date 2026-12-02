@@ -1,0 +1,68 @@
+{
+  "pos_hallway_with_fire.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\samples\\pos_hallway_with_fire.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\fix1_pos_hallway_with_fire_monitor.mp4",
+    "n_frames": 240,
+    "fps": 29.97,
+    "src_size": [
+      1280,
+      720
+    ],
+    "work_size": [
+      1280,
+      720
+    ],
+    "alarm_frames": 180,
+    "suspect_frames": 13,
+    "normal_frames": 47,
+    "fire_alarm_frames": 180,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  },
+  "pexels_7651686_single_walk.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\pexels_7651686_single_walk\\pexels_7651686_single_walk.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\fix1_pexels_7651686_single_walk_monitor.mp4",
+    "n_frames": 232,
+    "fps": 30.0,
+    "src_size": [
+      1280,
+      720
+    ],
+    "work_size": [
+      1280,
+      720
+    ],
+    "alarm_frames": 28,
+    "suspect_frames": 25,
+    "normal_frames": 179,
+    "fire_alarm_frames": 28,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  },
+  "4723-179738625_medium.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\hallway-videos\\4723-179738625_medium.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\fix1_4723-179738625_medium_monitor.mp4",
+    "n_frames": 343,
+    "fps": 25.0,
+    "src_size": [
+      1280,
+      720
+    ],
+    "work_size": [
+      1280,
+      720
+    ],
+    "alarm_frames": 0,
+    "suspect_frames": 220,
+    "normal_frames": 123,
+    "fire_alarm_frames": 0,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "pos_hallway_with_fire.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\samples\\pos_hallway_with_fire.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\combined_pos_hallway_with_fire_monitor.mp4",
+    "n_frames": 240,
+    "fps": 29.97,
+    "src_size": [
+      1280,
+      720
+    ],
+    "work_size": [
+      1280,
+      720
+    ],
+    "alarm_frames": 180,
+    "suspect_frames": 13,
+    "normal_frames": 47,
+    "fire_alarm_frames": 180,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  },
+  "pos_hallway_with_smoke.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\samples\\pos_hallway_with_smoke.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\combined_pos_hallway_with_smoke_monitor.mp4",
+    "n_frames": 240,
+    "fps": 29.97,
+    "src_size": [
+      1280,
+      720
+    ],
+    "work_size": [
+      1280,
+      720
+    ],
+    "alarm_frames": 170,
+    "suspect_frames": 18,
+    "normal_frames": 52,
+    "fire_alarm_frames": 170,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  },
+  "pos_synth_hallway_fire.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\samples\\pos_synth_hallway_fire.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\combined_pos_synth_hallway_fire_monitor.mp4",
+    "n_frames": 160,
+    "fps": 25.0,
+    "src_size": [
+      1280,
+      1280
+    ],
+    "work_size": [
+      1280,
+      1280
+    ],
+    "alarm_frames": 97,
+    "suspect_frames": 44,
+    "normal_frames": 19,
+    "fire_alarm_frames": 97,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  },
+  "neg_hallway_5203510.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\samples\\neg_hallway_5203510.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\combined_neg_hallway_5203510_monitor.mp4",
+    "n_frames": 240,
+    "fps": 29.97,
+    "src_size": [
+      1280,
+      720
+    ],
+    "work_size": [
+      1280,
+      720
+    ],
+    "alarm_frames": 0,
+    "suspect_frames": 0,
+    "normal_frames": 240,
+    "fire_alarm_frames": 0,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  },
+  "4723-179738625_medium.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\hallway-videos\\4723-179738625_medium.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\combined_4723-179738625_medium_monitor.mp4",
+    "n_frames": 343,
+    "fps": 25.0,
+    "src_size": [
+      1280,
+      720
+    ],
+    "work_size": [
+      1280,
+      720
+    ],
+    "alarm_frames": 0,
+    "suspect_frames": 220,
+    "normal_frames": 123,
+    "fire_alarm_frames": 0,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  },
+  "13008039-hd_1920_1080_24fps.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\hallway-videos\\13008039-hd_1920_1080_24fps.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\combined_13008039-hd_1920_1080_24fps_monitor.mp4",
+    "n_frames": 537,
+    "fps": 23.976023976023978,
+    "src_size": [
+      1920,
+      1080
+    ],
+    "work_size": [
+      1280,
+      720
+    ],
+    "alarm_frames": 0,
+    "suspect_frames": 0,
+    "normal_frames": 537,
+    "fire_alarm_frames": 0,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  },
+  "pexels_8439428_group_flee.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\pexels_8439428_group_flee\\pexels_8439428_group_flee.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\combined_pexels_8439428_group_flee_monitor.mp4",
+    "n_frames": 413,
+    "fps": 25.0,
+    "src_size": [
+      1280,
+      720
+    ],
+    "work_size": [
+      1280,
+      720
+    ],
+    "alarm_frames": 223,
+    "suspect_frames": 127,
+    "normal_frames": 63,
+    "fire_alarm_frames": 0,
+    "panic_alarm_frames": 223,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  },
+  "pexels_7651686_single_walk.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\pexels_7651686_single_walk\\pexels_7651686_single_walk.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\combined_pexels_7651686_single_walk_monitor.mp4",
+    "n_frames": 232,
+    "fps": 30.0,
+    "src_size": [
+      1280,
+      720
+    ],
+    "work_size": [
+      1280,
+      720
+    ],
+    "alarm_frames": 28,
+    "suspect_frames": 28,
+    "normal_frames": 176,
+    "fire_alarm_frames": 28,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  },
+  "umn_05_indoor_walk.mp4": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\umn_05_indoor_walk\\umn_05_indoor_walk.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\corridor_monitor\\outputs\\combined_umn_05_indoor_walk_monitor.mp4",
+    "n_frames": 477,
+    "fps": 30.0,
+    "src_size": [
+      320,
+      240
+    ],
+    "work_size": [
+      320,
+      240
+    ],
+    "alarm_frames": 0,
+    "suspect_frames": 269,
+    "normal_frames": 208,
+    "fire_alarm_frames": 0,
+    "panic_alarm_frames": 0,
+    "stgcn_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+    "fire_weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\runs\\detect\\fire_smoke_corridor\\weights\\best.pt",
+    "cancelled": false
+  }
+}

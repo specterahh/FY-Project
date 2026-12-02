@@ -1,0 +1,451 @@
+Training v2 on AMD Radeon RX 9070 XT devices ['AMD Radeon(TM) Graphics', 'AMD Radeon RX 9070 XT']
+sequences train=2852 val=2408 test=1688
+train groups {'evac_run': 1091, 'pexels_run': 34, 'pexels_walk': 37, 'umn_run': 75, 'umn_walk': 1615}
+val groups {'evac_run': 1187, 'pexels_walk': 16, 'pexels_run': 37, 'umn_run': 47, 'umn_walk': 1121}
+MIOpen: Warning [ParseAndLoadDb] File is unreadable: "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\.venv\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\gfx120140.HIP.fdb.txt"
+MIOpen: Warning [LgbmPcfgMetadata] lgbm_pcfg: cannot open "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\.venv\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\lgbm_pcfg.bin"; picker will abstain
+epoch 01 loss=0.4412 train_acc=0.800 val_acc=0.579 core=0.377 pexels_walk=0.0 pexels_run=0.13513513513513514 umn_walk=0.5646743978590544 umn_run=0.8085106382978723 time=14.9s
+  saved C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v2.pt core_score 0.37708004282301544
+epoch 02 loss=0.2909 train_acc=0.866 val_acc=0.554 core=0.677 pexels_walk=1.0 pexels_run=0.21621621621621623 umn_walk=0.7475468331846565 umn_run=0.7446808510638298 time=5.2s
+  saved C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v2.pt core_score 0.6771109751161757
+epoch 03 loss=0.2171 train_acc=0.918 val_acc=0.559 core=0.711 pexels_walk=1.0 pexels_run=0.32432432432432434 umn_walk=0.8795718108831401 umn_run=0.6382978723404256 time=4.8s
+  saved C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v2.pt core_score 0.7105485018869724
+epoch 04 loss=0.1931 train_acc=0.926 val_acc=0.633 core=0.607 pexels_walk=0.5625 pexels_run=0.24324324324324326 umn_walk=0.9420160570918823 umn_run=0.6808510638297872 time=3.8s
+epoch 05 loss=0.1756 train_acc=0.931 val_acc=0.618 core=0.885 pexels_walk=1.0 pexels_run=0.972972972972973 umn_walk=0.6931311329170383 umn_run=0.8723404255319149 time=3.3s
+  saved C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v2.pt core_score 0.8846111328554815
+epoch 06 loss=0.1646 train_acc=0.938 val_acc=0.585 core=0.597 pexels_walk=0.0 pexels_run=0.7567567567567568 umn_walk=0.7814451382694023 umn_run=0.851063829787234 time=3.3s
+epoch 07 loss=0.1395 train_acc=0.945 val_acc=0.596 core=0.630 pexels_walk=0.0 pexels_run=0.972972972972973 umn_walk=0.8456735057983943 umn_run=0.7021276595744681 time=3.3s
+epoch 08 loss=0.1421 train_acc=0.949 val_acc=0.624 core=0.801 pexels_walk=1.0 pexels_run=0.5675675675675675 umn_walk=0.8510258697591436 umn_run=0.7872340425531915 time=3.3s
+epoch 09 loss=0.1337 train_acc=0.958 val_acc=0.659 core=0.609 pexels_walk=0.0 pexels_run=0.5945945945945946 umn_walk=0.9268510258697591 umn_run=0.9148936170212766 time=3.3s
+epoch 10 loss=0.1143 train_acc=0.957 val_acc=0.614 core=0.868 pexels_walk=1.0 pexels_run=0.918918918918919 umn_walk=0.9152542372881356 umn_run=0.6382978723404256 time=3.3s
+epoch 11 loss=0.0881 train_acc=0.967 val_acc=0.637 core=0.608 pexels_walk=0.125 pexels_run=0.5135135135135135 umn_walk=0.9634255129348795 umn_run=0.8297872340425532 time=3.3s
+epoch 12 loss=0.0904 train_acc=0.970 val_acc=0.645 core=0.544 pexels_walk=0.0 pexels_run=0.4864864864864865 umn_walk=0.9009812667261374 umn_run=0.7872340425531915 time=3.4s
+epoch 13 loss=0.1243 train_acc=0.958 val_acc=0.606 core=0.828 pexels_walk=0.9375 pexels_run=0.7837837837837838 umn_walk=0.9107939339875112 umn_run=0.6808510638297872 time=3.3s
+epoch 14 loss=0.1022 train_acc=0.967 val_acc=0.651 core=0.602 pexels_walk=0.0 pexels_run=0.6486486486486487 umn_walk=0.9063336306868867 umn_run=0.851063829787234 time=3.3s
+epoch 15 loss=0.0816 train_acc=0.968 val_acc=0.665 core=0.638 pexels_walk=0.0 pexels_run=0.8378378378378378 umn_walk=0.9500446030330062 umn_run=0.7659574468085106 time=3.3s
+epoch 16 loss=0.1016 train_acc=0.965 val_acc=0.667 core=0.881 pexels_walk=1.0 pexels_run=0.8648648648648649 umn_walk=0.8947368421052632 umn_run=0.7659574468085106 time=3.4s
+epoch 17 loss=0.0834 train_acc=0.969 val_acc=0.602 core=0.632 pexels_walk=0.0 pexels_run=0.918918918918919 umn_walk=0.6949152542372882 umn_run=0.9148936170212766 time=3.3s
+epoch 18 loss=0.0739 train_acc=0.977 val_acc=0.625 core=0.639 pexels_walk=0.0 pexels_run=0.8648648648648649 umn_walk=0.8608385370205174 umn_run=0.8297872340425532 time=3.3s
+epoch 19 loss=0.0912 train_acc=0.969 val_acc=0.635 core=0.686 pexels_walk=0.0 pexels_run=1.0 umn_walk=0.9134701159678859 umn_run=0.8297872340425532 time=3.3s
+epoch 20 loss=0.0648 train_acc=0.980 val_acc=0.674 core=0.724 pexels_walk=0.0625 pexels_run=1.0 umn_walk=0.9598572702943801 umn_run=0.8723404255319149 time=3.3s
+epoch 21 loss=0.0805 train_acc=0.977 val_acc=0.663 core=0.692 pexels_walk=0.0 pexels_run=1.0 umn_walk=0.9375557537912578 umn_run=0.8297872340425532 time=3.3s
+epoch 22 loss=0.0674 train_acc=0.979 val_acc=0.669 core=0.576 pexels_walk=0.0 pexels_run=0.5405405405405406 umn_walk=0.9768064228367529 umn_run=0.7872340425531915 time=3.3s
+epoch 23 loss=0.0576 train_acc=0.984 val_acc=0.677 core=0.689 pexels_walk=0.0 pexels_run=0.918918918918919 umn_walk=0.9223907225691347 umn_run=0.9148936170212766 time=3.3s
+epoch 24 loss=0.0532 train_acc=0.981 val_acc=0.642 core=0.726 pexels_walk=0.3125 pexels_run=0.8378378378378378 umn_walk=0.9875111507582516 umn_run=0.7659574468085106 time=3.3s
+epoch 25 loss=0.0390 train_acc=0.985 val_acc=0.663 core=0.631 pexels_walk=0.0 pexels_run=0.7027027027027027 umn_walk=0.9696699375557538 umn_run=0.851063829787234 time=3.3s
+epoch 26 loss=0.0430 train_acc=0.984 val_acc=0.637 core=0.675 pexels_walk=0.0 pexels_run=0.8918918918918919 umn_walk=0.9161462979482605 umn_run=0.8936170212765957 time=3.3s
+epoch 27 loss=0.0758 train_acc=0.982 val_acc=0.686 core=0.706 pexels_walk=0.0 pexels_run=1.0 umn_walk=0.9527207850133809 umn_run=0.8723404255319149 time=3.3s
+epoch 28 loss=0.0467 train_acc=0.985 val_acc=0.647 core=0.686 pexels_walk=0.0 pexels_run=0.9459459459459459 umn_walk=0.9696699375557538 umn_run=0.8297872340425532 time=3.4s
+epoch 29 loss=0.0554 train_acc=0.984 val_acc=0.657 core=0.685 pexels_walk=0.0 pexels_run=1.0 umn_walk=0.9723461195361285 umn_run=0.7659574468085106 time=3.3s
+epoch 30 loss=0.0466 train_acc=0.987 val_acc=0.654 core=0.683 pexels_walk=0.0 pexels_run=0.9459459459459459 umn_walk=0.975914362176628 umn_run=0.8085106382978723 time=3.3s
+epoch 31 loss=0.0360 train_acc=0.988 val_acc=0.672 core=0.697 pexels_walk=0.0 pexels_run=0.972972972972973 umn_walk=0.9652096342551294 umn_run=0.851063829787234 time=3.3s
+epoch 32 loss=0.0306 train_acc=0.991 val_acc=0.654 core=0.699 pexels_walk=0.0 pexels_run=1.0 umn_walk=0.9464763603925067 umn_run=0.851063829787234 time=3.3s
+epoch 33 loss=0.0295 train_acc=0.992 val_acc=0.678 core=0.715 pexels_walk=0.0 pexels_run=1.0 umn_walk=0.9652096342551294 umn_run=0.8936170212765957 time=3.4s
+epoch 34 loss=0.0235 train_acc=0.993 val_acc=0.666 core=0.687 pexels_walk=0.0 pexels_run=0.918918918918919 umn_walk=0.9785905441570026 umn_run=0.851063829787234 time=3.4s
+epoch 35 loss=0.0247 train_acc=0.992 val_acc=0.676 core=0.711 pexels_walk=0.0 pexels_run=1.0 umn_walk=0.9714540588760036 umn_run=0.8723404255319149 time=3.3s
+epoch 36 loss=0.0303 train_acc=0.992 val_acc=0.671 core=0.701 pexels_walk=0.0 pexels_run=0.972972972972973 umn_walk=0.9785905441570026 umn_run=0.851063829787234 time=3.3s
+epoch 37 loss=0.0325 train_acc=0.988 val_acc=0.681 core=0.698 pexels_walk=0.0 pexels_run=0.972972972972973 umn_walk=0.967885816235504 umn_run=0.851063829787234 time=3.3s
+epoch 38 loss=0.0223 train_acc=0.993 val_acc=0.659 core=0.668 pexels_walk=0.0 pexels_run=0.8648648648648649 umn_walk=0.9785905441570026 umn_run=0.8297872340425532 time=3.3s
+epoch 39 loss=0.0321 train_acc=0.994 val_acc=0.686 core=0.693 pexels_walk=0.0 pexels_run=0.9459459459459459 umn_walk=0.975914362176628 umn_run=0.851063829787234 time=3.3s
+epoch 40 loss=0.0240 train_acc=0.993 val_acc=0.681 core=0.711 pexels_walk=0.0 pexels_run=1.0 umn_walk=0.9732381801962533 umn_run=0.8723404255319149 time=3.3s
+MIOpen: Warning [LgbmMetadata] LGBM metadata load failed (Terminal01:C:/home/runner/_work/rockrel/rockrel/rocm-libraries/projects/miopen/src/include\miopen/conv/heuristics/ai_heuristics.hpp:123: Unable to load file: C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\.venv\Lib\site-packages\_rocm_sdk_libraries\bin\lgbm_model_meta.json); picker will abstain
+{
+  "ok": true,
+  "device": "AMD Radeon RX 9070 XT",
+  "train_sequences": 2852,
+  "val_sequences": 2408,
+  "test_sequences": 1688,
+  "train_groups": {
+    "evac_run": 1091,
+    "pexels_run": 34,
+    "pexels_walk": 37,
+    "umn_run": 75,
+    "umn_walk": 1615
+  },
+  "val_groups": {
+    "evac_run": 1187,
+    "pexels_walk": 16,
+    "pexels_run": 37,
+    "umn_run": 47,
+    "umn_walk": 1121
+  },
+  "best_epoch": 5,
+  "best_core_score": 0.8846111328554815,
+  "best_val": {
+    "n": 2408,
+    "acc": 0.6183554817275747,
+    "precision_run": 0.6692307692307692,
+    "recall_run": 0.5476003147128246,
+    "f1_run": 0.6023366508005191,
+    "confusion": [
+      [
+        793,
+        344
+      ],
+      [
+        575,
+        696
+      ]
+    ],
+    "pexels_walk_n": 16,
+    "pexels_walk_acc": 1.0,
+    "pexels_walk_frac_pred_run": 0.0,
+    "pexels_run_n": 37,
+    "pexels_run_acc": 0.972972972972973,
+    "pexels_run_frac_pred_run": 0.972972972972973,
+    "umn_walk_n": 1121,
+    "umn_walk_acc": 0.6931311329170383,
+    "umn_walk_frac_pred_run": 0.3068688670829616,
+    "umn_run_n": 47,
+    "umn_run_acc": 0.8723404255319149,
+    "umn_run_frac_pred_run": 0.8723404255319149,
+    "evac_run_n": 1187,
+    "evac_run_acc": 0.5214827295703454,
+    "evac_run_frac_pred_run": 0.5214827295703454,
+    "core_score": 0.8846111328554815
+  },
+  "test": {
+    "n": 1688,
+    "acc": 0.667654028436019,
+    "precision_run": 0.4527027027027027,
+    "recall_run": 0.6822810590631364,
+    "f1_run": 0.5442729488220959,
+    "confusion": [
+      [
+        792,
+        405
+      ],
+      [
+        156,
+        335
+      ]
+    ],
+    "pexels_walk_n": 35,
+    "pexels_walk_acc": 0.6857142857142857,
+    "pexels_walk_frac_pred_run": 0.3142857142857143,
+    "pexels_run_n": 51,
+    "pexels_run_acc": 0.43137254901960786,
+    "pexels_run_frac_pred_run": 0.43137254901960786,
+    "umn_walk_n": 1162,
+    "umn_walk_acc": 0.6609294320137694,
+    "umn_walk_frac_pred_run": 0.33907056798623064,
+    "umn_run_n": 43,
+    "umn_run_acc": 0.8837209302325582,
+    "umn_run_frac_pred_run": 0.8837209302325582,
+    "evac_run_n": 397,
+    "evac_run_acc": 0.6926952141057935,
+    "evac_run_frac_pred_run": 0.6926952141057935,
+    "core_score": 0.6654342992450553
+  },
+  "per_clip_stored_seqs": {
+    "pexels_6429455_pair_run": {
+      "n": 15,
+      "acc": 0.8666666666666667,
+      "precision_run": 1.0,
+      "recall_run": 0.8666666666666667,
+      "f1_run": 0.9285714285714286,
+      "confusion": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          13
+        ]
+      ],
+      "pexels_walk_n": 0,
+      "pexels_walk_acc": null,
+      "pexels_walk_frac_pred_run": null,
+      "pexels_run_n": 15,
+      "pexels_run_acc": 0.8666666666666667,
+      "pexels_run_frac_pred_run": 0.8666666666666667,
+      "umn_walk_n": 0,
+      "umn_walk_acc": null,
+      "umn_walk_frac_pred_run": null,
+      "umn_run_n": 0,
+      "umn_run_acc": null,
+      "umn_run_frac_pred_run": null,
+      "evac_run_n": 0,
+      "evac_run_acc": null,
+      "evac_run_frac_pred_run": null,
+      "core_score": 0.8666666666666667,
+      "split": "train"
+    },
+    "pexels_7252270_single_walk": {
+      "n": 15,
+      "acc": 1.0,
+      "precision_run": 0.0,
+      "recall_run": 0.0,
+      "f1_run": 0.0,
+      "confusion": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pexels_walk_n": 15,
+      "pexels_walk_acc": 1.0,
+      "pexels_walk_frac_pred_run": 0.0,
+      "pexels_run_n": 0,
+      "pexels_run_acc": null,
+      "pexels_run_frac_pred_run": null,
+      "umn_walk_n": 0,
+      "umn_walk_acc": null,
+      "umn_walk_frac_pred_run": null,
+      "umn_run_n": 0,
+      "umn_run_acc": null,
+      "umn_run_frac_pred_run": null,
+      "evac_run_n": 0,
+      "evac_run_acc": null,
+      "evac_run_frac_pred_run": null,
+      "core_score": 1.0,
+      "split": "train"
+    },
+    "pexels_7652109_single_walk": {
+      "n": 22,
+      "acc": 0.8636363636363636,
+      "precision_run": 0.0,
+      "recall_run": 0.0,
+      "f1_run": 0.0,
+      "confusion": [
+        [
+          19,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pexels_walk_n": 22,
+      "pexels_walk_acc": 0.8636363636363636,
+      "pexels_walk_frac_pred_run": 0.13636363636363635,
+      "pexels_run_n": 0,
+      "pexels_run_acc": null,
+      "pexels_run_frac_pred_run": null,
+      "umn_walk_n": 0,
+      "umn_walk_acc": null,
+      "umn_walk_frac_pred_run": null,
+      "umn_run_n": 0,
+      "umn_run_acc": null,
+      "umn_run_frac_pred_run": null,
+      "evac_run_n": 0,
+      "evac_run_acc": null,
+      "evac_run_frac_pred_run": null,
+      "core_score": 0.8636363636363636,
+      "split": "train"
+    },
+    "pexels_8935555_group_flee": {
+      "n": 19,
+      "acc": 1.0,
+      "precision_run": 1.0,
+      "recall_run": 1.0,
+      "f1_run": 1.0,
+      "confusion": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          19
+        ]
+      ],
+      "pexels_walk_n": 0,
+      "pexels_walk_acc": null,
+      "pexels_walk_frac_pred_run": null,
+      "pexels_run_n": 19,
+      "pexels_run_acc": 1.0,
+      "pexels_run_frac_pred_run": 1.0,
+      "umn_walk_n": 0,
+      "umn_walk_acc": null,
+      "umn_walk_frac_pred_run": null,
+      "umn_run_n": 0,
+      "umn_run_acc": null,
+      "umn_run_frac_pred_run": null,
+      "evac_run_n": 0,
+      "evac_run_acc": null,
+      "evac_run_frac_pred_run": null,
+      "core_score": 1.0,
+      "split": "train"
+    },
+    "pexels_14569532_single_walk": {
+      "n": 16,
+      "acc": 1.0,
+      "precision_run": 0.0,
+      "recall_run": 0.0,
+      "f1_run": 0.0,
+      "confusion": [
+        [
+          16,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pexels_walk_n": 16,
+      "pexels_walk_acc": 1.0,
+      "pexels_walk_frac_pred_run": 0.0,
+      "pexels_run_n": 0,
+      "pexels_run_acc": null,
+      "pexels_run_frac_pred_run": null,
+      "umn_walk_n": 0,
+      "umn_walk_acc": null,
+      "umn_walk_frac_pred_run": null,
+      "umn_run_n": 0,
+      "umn_run_acc": null,
+      "umn_run_frac_pred_run": null,
+      "evac_run_n": 0,
+      "evac_run_acc": null,
+      "evac_run_frac_pred_run": null,
+      "core_score": 1.0,
+      "split": "val"
+    },
+    "pexels_6281850_pair_run": {
+      "n": 37,
+      "acc": 0.972972972972973,
+      "precision_run": 1.0,
+      "recall_run": 0.972972972972973,
+      "f1_run": 0.9863013698630138,
+      "confusion": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          36
+        ]
+      ],
+      "pexels_walk_n": 0,
+      "pexels_walk_acc": null,
+      "pexels_walk_frac_pred_run": null,
+      "pexels_run_n": 37,
+      "pexels_run_acc": 0.972972972972973,
+      "pexels_run_frac_pred_run": 0.972972972972973,
+      "umn_walk_n": 0,
+      "umn_walk_acc": null,
+      "umn_walk_frac_pred_run": null,
+      "umn_run_n": 0,
+      "umn_run_acc": null,
+      "umn_run_frac_pred_run": null,
+      "evac_run_n": 0,
+      "evac_run_acc": null,
+      "evac_run_frac_pred_run": null,
+      "core_score": 0.972972972972973,
+      "split": "val"
+    },
+    "pexels_7651615_single_hurry": {
+      "n": 26,
+      "acc": 0.7692307692307693,
+      "precision_run": 0.0,
+      "recall_run": 0.0,
+      "f1_run": 0.0,
+      "confusion": [
+        [
+          20,
+          6
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pexels_walk_n": 26,
+      "pexels_walk_acc": 0.7692307692307693,
+      "pexels_walk_frac_pred_run": 0.23076923076923078,
+      "pexels_run_n": 0,
+      "pexels_run_acc": null,
+      "pexels_run_frac_pred_run": null,
+      "umn_walk_n": 0,
+      "umn_walk_acc": null,
+      "umn_walk_frac_pred_run": null,
+      "umn_run_n": 0,
+      "umn_run_acc": null,
+      "umn_run_frac_pred_run": null,
+      "evac_run_n": 0,
+      "evac_run_acc": null,
+      "evac_run_frac_pred_run": null,
+      "core_score": 0.7692307692307693,
+      "split": "test"
+    },
+    "pexels_7651686_single_walk": {
+      "n": 9,
+      "acc": 0.4444444444444444,
+      "precision_run": 0.0,
+      "recall_run": 0.0,
+      "f1_run": 0.0,
+      "confusion": [
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pexels_walk_n": 9,
+      "pexels_walk_acc": 0.4444444444444444,
+      "pexels_walk_frac_pred_run": 0.5555555555555556,
+      "pexels_run_n": 0,
+      "pexels_run_acc": null,
+      "pexels_run_frac_pred_run": null,
+      "umn_walk_n": 0,
+      "umn_walk_acc": null,
+      "umn_walk_frac_pred_run": null,
+      "umn_run_n": 0,
+      "umn_run_acc": null,
+      "umn_run_frac_pred_run": null,
+      "evac_run_n": 0,
+      "evac_run_acc": null,
+      "evac_run_frac_pred_run": null,
+      "core_score": 0.4444444444444444,
+      "split": "test"
+    },
+    "pexels_8439428_group_flee": {
+      "n": 51,
+      "acc": 0.43137254901960786,
+      "precision_run": 1.0,
+      "recall_run": 0.43137254901960786,
+      "f1_run": 0.6027397260273972,
+      "confusion": [
+        [
+          0,
+          0
+        ],
+        [
+          29,
+          22
+        ]
+      ],
+      "pexels_walk_n": 0,
+      "pexels_walk_acc": null,
+      "pexels_walk_frac_pred_run": null,
+      "pexels_run_n": 51,
+      "pexels_run_acc": 0.43137254901960786,
+      "pexels_run_frac_pred_run": 0.43137254901960786,
+      "umn_walk_n": 0,
+      "umn_walk_acc": null,
+      "umn_walk_frac_pred_run": null,
+      "umn_run_n": 0,
+      "umn_run_acc": null,
+      "umn_run_frac_pred_run": null,
+      "evac_run_n": 0,
+      "evac_run_acc": null,
+      "evac_run_frac_pred_run": null,
+      "core_score": 0.43137254901960786,
+      "split": "test"
+    }
+  },
+  "weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v2.pt",
+  "v1_weights_untouched": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_best.pt",
+  "selection": "core_score = mean(pexels_walk, pexels_run, umn_walk, umn_run acc on val)"
+}

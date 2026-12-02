@@ -1,0 +1,17 @@
+{
+  "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\pexels_8439428_group_flee\\pexels_8439428_group_flee.mp4",
+  "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\group_flee_pexels_8439428.mp4",
+  "n_frames": 413,
+  "fps": 25.0,
+  "max_people": 5,
+  "alarm_frames": 292,
+  "alarm_ratio": 0.7070217917675545,
+  "final_reason": "runners=0 < 2 (single or no runner is not an alarm)",
+  "shots": [
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\group_flee_pexels_8439428_f0.jpg",
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\group_flee_pexels_8439428_f25.jpg",
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\group_flee_pexels_8439428_f50.jpg",
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\group_flee_pexels_8439428_f75.jpg"
+  ],
+  "would_alarm": true
+}

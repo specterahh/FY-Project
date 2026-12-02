@@ -1,0 +1,162 @@
+[
+  {
+    "clip_id": "umn_02_lawn_walk",
+    "split": "val",
+    "clip_label": "group_walk",
+    "n_frames": 650,
+    "max_people": 16,
+    "alarm_frames": 0,
+    "alarm_ratio": 0.0,
+    "would_alarm": false,
+    "walk_label_ratio": 0.9792320695484182,
+    "run_label_ratio": 0.020767930451581745,
+    "primary_track": {
+      "tid": 7,
+      "frames": 629,
+      "walk_frames": 625,
+      "run_frames": 4,
+      "walk_ratio": 0.9936406995230525,
+      "run_ratio": 0.006359300476947536
+    }
+  },
+  {
+    "clip_id": "umn_04_indoor_walk",
+    "split": "val",
+    "clip_label": "group_walk",
+    "n_frames": 548,
+    "max_people": 15,
+    "alarm_frames": 0,
+    "alarm_ratio": 0.0,
+    "would_alarm": false,
+    "walk_label_ratio": 0.9813783501566307,
+    "run_label_ratio": 0.018621649843369302,
+    "primary_track": {
+      "tid": 11,
+      "frames": 519,
+      "walk_frames": 487,
+      "run_frames": 32,
+      "walk_ratio": 0.9383429672447013,
+      "run_ratio": 0.06165703275529865
+    }
+  },
+  {
+    "clip_id": "umn_05_indoor_walk",
+    "split": "test",
+    "clip_label": "group_walk",
+    "n_frames": 477,
+    "max_people": 15,
+    "alarm_frames": 0,
+    "alarm_ratio": 0.0,
+    "would_alarm": false,
+    "walk_label_ratio": 0.914609739826551,
+    "run_label_ratio": 0.08539026017344896,
+    "primary_track": {
+      "tid": 1,
+      "frames": 466,
+      "walk_frames": 466,
+      "run_frames": 0,
+      "walk_ratio": 1.0,
+      "run_ratio": 0.0
+    }
+  },
+  {
+    "clip_id": "umn_08_indoor_walk",
+    "split": "test",
+    "clip_label": "group_walk",
+    "n_frames": 439,
+    "max_people": 16,
+    "alarm_frames": 0,
+    "alarm_ratio": 0.0,
+    "would_alarm": false,
+    "walk_label_ratio": 0.9515544535571238,
+    "run_label_ratio": 0.048445546442876214,
+    "primary_track": {
+      "tid": 7,
+      "frames": 428,
+      "walk_frames": 394,
+      "run_frames": 34,
+      "walk_ratio": 0.9205607476635514,
+      "run_ratio": 0.0794392523364486
+    }
+  },
+  {
+    "clip_id": "umn_10_plaza_walk",
+    "split": "val",
+    "clip_label": "group_walk",
+    "n_frames": 555,
+    "max_people": 16,
+    "alarm_frames": 0,
+    "alarm_ratio": 0.0,
+    "would_alarm": false,
+    "walk_label_ratio": 0.9022147147147147,
+    "run_label_ratio": 0.09778528528528528,
+    "primary_track": {
+      "tid": 5,
+      "frames": 505,
+      "walk_frames": 505,
+      "run_frames": 0,
+      "walk_ratio": 1.0,
+      "run_ratio": 0.0
+    }
+  },
+  {
+    "clip_id": "umn_11_plaza_walk",
+    "split": "test",
+    "clip_label": "group_walk",
+    "n_frames": 702,
+    "max_people": 18,
+    "alarm_frames": 167,
+    "alarm_ratio": 0.2378917378917379,
+    "would_alarm": true,
+    "walk_label_ratio": 0.913135593220339,
+    "run_label_ratio": 0.08686440677966102,
+    "primary_track": {
+      "tid": 1,
+      "frames": 690,
+      "walk_frames": 690,
+      "run_frames": 0,
+      "walk_ratio": 1.0,
+      "run_ratio": 0.0
+    }
+  },
+  {
+    "clip_id": "pexels_14569532_single_walk",
+    "split": "val",
+    "clip_label": "single_walk",
+    "n_frames": 282,
+    "max_people": 2,
+    "alarm_frames": 0,
+    "alarm_ratio": 0.0,
+    "would_alarm": false,
+    "walk_label_ratio": 1.0,
+    "run_label_ratio": 0.0,
+    "primary_track": {
+      "tid": 1,
+      "frames": 61,
+      "walk_frames": 61,
+      "run_frames": 0,
+      "walk_ratio": 1.0,
+      "run_ratio": 0.0
+    }
+  },
+  {
+    "clip_id": "pexels_7652109_single_walk",
+    "split": "train",
+    "clip_label": "single_walk",
+    "n_frames": 318,
+    "max_people": 2,
+    "alarm_frames": 0,
+    "alarm_ratio": 0.0,
+    "would_alarm": false,
+    "walk_label_ratio": 1.0,
+    "run_label_ratio": 0.0,
+    "primary_track": {
+      "tid": 1,
+      "frames": 265,
+      "walk_frames": 265,
+      "run_frames": 0,
+      "walk_ratio": 1.0,
+      "run_ratio": 0.0
+    }
+  }
+]

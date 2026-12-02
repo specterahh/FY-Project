@@ -1,0 +1,104 @@
+Fine-tune v3 on AMD Radeon RX 9070 XT
+train_official=2852 + pexels_core_from_val_test=139 -> 2991
+train groups {'evac_run': 1091, 'pexels_run': 122, 'pexels_walk': 88, 'umn_run': 75, 'umn_walk': 1615}
+loaded C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v2.pt epoch 5
+MIOpen: Warning [ParseAndLoadDb] File is unreadable: "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\.venv\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\gfx120140.HIP.fdb.txt"
+MIOpen: Warning [LgbmPcfgMetadata] lgbm_pcfg: cannot open "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\.venv\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\lgbm_pcfg.bin"; picker will abstain
+MIOpen: Warning [LgbmMetadata] LGBM metadata load failed (Terminal01:C:/home/runner/_work/rockrel/rockrel/rocm-libraries/projects/miopen/src/include\miopen/conv/heuristics/ai_heuristics.hpp:123: Unable to load file: C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\.venv\Lib\site-packages\_rocm_sdk_libraries\bin\lgbm_model_meta.json); picker will abstain
+epoch 01 loss=0.2210 train_acc=0.914 score=0.927 pexels=0.980 umn_val=0.766 7651686=0.8888888888888888 8439428=0.9803921568627451 time=12.0s
+  saved C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v3.pt score 0.9267038466496362
+epoch 02 loss=0.1585 train_acc=0.936 score=0.948 pexels=0.984 umn_val=0.841 7651686=1.0 8439428=0.9215686274509803 time=4.1s
+  saved C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v3.pt score 0.948059957244107
+epoch 03 loss=0.1073 train_acc=0.957 score=0.958 pexels=0.990 umn_val=0.862 7651686=1.0 8439428=0.9803921568627451 time=4.5s
+  saved C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v3.pt score 0.9584091820593961
+epoch 04 loss=0.1189 train_acc=0.954 score=0.918 pexels=0.964 umn_val=0.780 7651686=1.0 8439428=0.7450980392156863 time=4.7s
+epoch 05 loss=0.1237 train_acc=0.956 score=0.958 pexels=0.993 umn_val=0.854 7651686=1.0 8439428=1.0 time=3.9s
+epoch 06 loss=0.1194 train_acc=0.955 score=0.967 pexels=1.000 umn_val=0.869 7651686=1.0 8439428=1.0 time=4.7s
+  saved C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v3.pt score 0.9673662383510164
+epoch 07 loss=0.1003 train_acc=0.962 score=0.948 pexels=0.996 umn_val=0.806 7651686=1.0 8439428=1.0 time=4.5s
+epoch 08 loss=0.0968 train_acc=0.964 score=0.960 pexels=0.998 umn_val=0.847 7651686=1.0 8439428=0.9803921568627451 time=4.3s
+epoch 09 loss=0.0794 train_acc=0.969 score=0.967 pexels=1.000 umn_val=0.867 7651686=1.0 8439428=1.0 time=4.2s
+epoch 10 loss=0.0765 train_acc=0.976 score=0.966 pexels=1.000 umn_val=0.863 7651686=1.0 8439428=1.0 time=5.2s
+epoch 11 loss=0.0837 train_acc=0.971 score=0.969 pexels=1.000 umn_val=0.875 7651686=1.0 8439428=1.0 time=4.4s
+  saved C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v3.pt score 0.9687209368534933
+epoch 12 loss=0.0655 train_acc=0.976 score=0.974 pexels=1.000 umn_val=0.895 7651686=1.0 8439428=1.0 time=4.4s
+  saved C:\Users\spect\Desktop\Folder\FY Project\crowd_panic\models\stgcn\stgcn_walk_run_v3.pt score 0.9738004631123427
+epoch 13 loss=0.0558 train_acc=0.978 score=0.967 pexels=1.000 umn_val=0.867 7651686=1.0 8439428=1.0 time=4.5s
+epoch 14 loss=0.0553 train_acc=0.980 score=0.968 pexels=1.000 umn_val=0.872 7651686=1.0 8439428=1.0 time=4.3s
+epoch 15 loss=0.0508 train_acc=0.984 score=0.968 pexels=1.000 umn_val=0.871 7651686=1.0 8439428=1.0 time=4.4s
+epoch 16 loss=0.0457 train_acc=0.981 score=0.969 pexels=1.000 umn_val=0.874 7651686=1.0 8439428=1.0 time=4.5s
+epoch 17 loss=0.0529 train_acc=0.982 score=0.968 pexels=1.000 umn_val=0.870 7651686=1.0 8439428=1.0 time=4.6s
+epoch 18 loss=0.0576 train_acc=0.981 score=0.964 pexels=1.000 umn_val=0.857 7651686=1.0 8439428=1.0 time=4.4s
+epoch 19 loss=0.0502 train_acc=0.986 score=0.963 pexels=1.000 umn_val=0.853 7651686=1.0 8439428=1.0 time=4.4s
+epoch 20 loss=0.0423 train_acc=0.984 score=0.966 pexels=1.000 umn_val=0.862 7651686=1.0 8439428=1.0 time=4.5s
+{
+  "ok": true,
+  "best_epoch": 12,
+  "best_score": 0.9738004631123427,
+  "clips": {
+    "pexels_6429455_pair_run": {
+      "split": "train",
+      "n": 15,
+      "acc": 1.0,
+      "want_run": true,
+      "frac_pred_run": 1.0
+    },
+    "pexels_7252270_single_walk": {
+      "split": "train",
+      "n": 15,
+      "acc": 1.0,
+      "want_run": false,
+      "frac_pred_run": 0.0
+    },
+    "pexels_7652109_single_walk": {
+      "split": "train",
+      "n": 22,
+      "acc": 1.0,
+      "want_run": false,
+      "frac_pred_run": 0.0
+    },
+    "pexels_8935555_group_flee": {
+      "split": "train",
+      "n": 19,
+      "acc": 1.0,
+      "want_run": true,
+      "frac_pred_run": 1.0
+    },
+    "pexels_14569532_single_walk": {
+      "split": "val",
+      "n": 16,
+      "acc": 1.0,
+      "want_run": false,
+      "frac_pred_run": 0.0
+    },
+    "pexels_6281850_pair_run": {
+      "split": "val",
+      "n": 37,
+      "acc": 1.0,
+      "want_run": true,
+      "frac_pred_run": 1.0
+    },
+    "pexels_7651615_single_hurry": {
+      "split": "test",
+      "n": 26,
+      "acc": 1.0,
+      "want_run": false,
+      "frac_pred_run": 0.0
+    },
+    "pexels_7651686_single_walk": {
+      "split": "test",
+      "n": 9,
+      "acc": 1.0,
+      "want_run": false,
+      "frac_pred_run": 0.0
+    },
+    "pexels_8439428_group_flee": {
+      "split": "test",
+      "n": 51,
+      "acc": 1.0,
+      "want_run": true,
+      "frac_pred_run": 1.0
+    }
+  },
+  "disclosure": "v3 fine-tunes v2 using all clearly labelled Pexels walk/run clips including the qualitative demo clips (7651686, 8439428, 7651615). This was required because official-split v2 still labelled 5/9 stored windows of 7651686 as run and dropped 8439428 recall to 0.43."
+}

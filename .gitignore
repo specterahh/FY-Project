@@ -1,0 +1,112 @@
+# ---- Python / packaging (standard) ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+# do not ignore project lib/ if it appears; these are packaging defaults
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments (never upload) ----
+.env
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ---- IDE / OS / office lock files ----
+.idea/
+.vscode/
+.cursorignore
+.cursorindexingignore
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
+*.lnk
+
+# ---- Secrets ----
+*.pem
+*.key
+credentials*
+secrets*
+
+# ---- Temporary / debug / backup scripts ----
+_tmp_*
+*_tmp_*
+*.bak
+*.bak_*
+*_backup_*
+
+# ---- Third-party / training source data (too large for GitHub; keep locally) ----
+# D-Fire original set, fire/smoke PNG materials, YOLO training set,
+# stock hallway videos/photos, synthesized training images, frame dumps.
+D-fire/
+materials/
+yolo_dataset/
+hallway-videos/
+hallway-photos/
+synthesized_final/
+extraction_output/
+detect_results/
+test1/
+
+# ---- crowd_panic: raw datasets, ffmpeg binaries, venv, bulky logs ----
+crowd_panic/.venv/
+crowd_panic/data/raw/
+crowd_panic/data/clips/
+crowd_panic/data/skeletons/
+crowd_panic/tools/
+crowd_panic/outputs/qualitative/
+crowd_panic/outputs/demo_v2/
+crowd_panic/outputs/demo_transfer.zip
+crowd_panic/outputs/samples/skeletons/
+crowd_panic/outputs/samples/clips/
+crowd_panic/logs/gate_measure/
+crowd_panic/crowd_panic_scripts.tar.gz
+crowd_panic/screenshots/_capture.ps1
+crowd_panic/screenshots/_preview.txt
+
+# Keep final ST-GCN weights used in the write-up; drop redundant last checkpoints
+crowd_panic/models/stgcn/stgcn_walk_run_last.pt
+crowd_panic/models/stgcn/stgcn_walk_run_v2_last.pt
+
+# ---- corridor_monitor: survey dumps, debug helpers, shortcut, raw intermediates ----
+corridor_monitor/_survey/
+corridor_monitor/_debug_*.py
+corridor_monitor/_inspect_*.py
+corridor_monitor/_print_*.py
+corridor_monitor/_quick_*.py
+corridor_monitor/_shot_*.py
+corridor_monitor/_test_*.py
+corridor_monitor/outputs/*_raw_mp4v.mp4
+corridor_monitor/outputs/fix1_*
+corridor_monitor/outputs/fix2_*
+corridor_monitor/outputs/pexels_*
+corridor_monitor/outputs/pos_hallway_with_fire_monitor.mp4
+corridor_monitor/outputs/pos_hallway_with_fire_monitor.json
+corridor_monitor/samples/_preview
+
+# Fire training: keep curves + best.pt; drop the later-epoch last.pt duplicate
+runs/detect/fire_smoke_corridor/weights/last.pt
+
+# Root scratch notes (not project documentation)
+新建 文本文档.txt

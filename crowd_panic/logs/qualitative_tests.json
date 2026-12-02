@@ -1,0 +1,125 @@
+{
+  "group_flee": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\pexels_8439428_group_flee\\pexels_8439428_group_flee.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\group_flee_pexels_8439428_group_flee.mp4",
+    "n_frames": 413,
+    "fps": 25.0,
+    "max_people": 5,
+    "alarm_frames": 292,
+    "alarm_ratio": 0.7070217917675545,
+    "final_reason": "runners=0 < 2 (single or no runner is not an alarm)",
+    "shots": [
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\group_flee_pexels_8439428_group_flee_f0.jpg",
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\group_flee_pexels_8439428_group_flee_f25.jpg",
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\group_flee_pexels_8439428_group_flee_f50.jpg",
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\group_flee_pexels_8439428_group_flee_f75.jpg"
+    ],
+    "would_alarm": true,
+    "clip_id": "pexels_8439428_group_flee",
+    "clip_label": "group_flee",
+    "expected_alarm": true
+  },
+  "single_negative": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\pexels_7651686_single_walk\\pexels_7651686_single_walk.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_walk_pexels_7651686_single_walk.mp4",
+    "n_frames": 232,
+    "fps": 30.0,
+    "max_people": 3,
+    "alarm_frames": 0,
+    "alarm_ratio": 0.0,
+    "final_reason": "runners=0 < 2 (single or no runner is not an alarm)",
+    "shots": [
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_walk_pexels_7651686_single_walk_f0.jpg",
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_walk_pexels_7651686_single_walk_f30.jpg",
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_walk_pexels_7651686_single_walk_f60.jpg",
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_walk_pexels_7651686_single_walk_f90.jpg"
+    ],
+    "would_alarm": false,
+    "clip_id": "pexels_7651686_single_walk",
+    "clip_label": "single_walk",
+    "expected_alarm": false
+  },
+  "corridor_calm": {
+    "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\hallway_13008039-hd_1920_1080_24fps\\hallway_13008039-hd_1920_1080_24fps.mp4",
+    "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\corridor_calm_hallway_13008039-hd_1920_1080_24fps.mp4",
+    "n_frames": 480,
+    "fps": 23.976,
+    "max_people": 1,
+    "alarm_frames": 0,
+    "alarm_ratio": 0.0,
+    "final_reason": "runners=0 < 2 (single or no runner is not an alarm)",
+    "shots": [
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\corridor_calm_hallway_13008039-hd_1920_1080_24fps_f0.jpg",
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\corridor_calm_hallway_13008039-hd_1920_1080_24fps_f23.jpg",
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\corridor_calm_hallway_13008039-hd_1920_1080_24fps_f47.jpg",
+      "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\corridor_calm_hallway_13008039-hd_1920_1080_24fps_f71.jpg"
+    ],
+    "would_alarm": false,
+    "clip_id": "hallway_13008039-hd_1920_1080_24fps",
+    "clip_label": "corridor_calm",
+    "expected_alarm": false
+  },
+  "additional": {
+    "umn_08_indoor_flee": {
+      "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\umn_08_indoor_flee\\umn_08_indoor_flee.mp4",
+      "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\group_flee_umn_umn_08_indoor_flee.mp4",
+      "n_frames": 198,
+      "fps": 30.0,
+      "max_people": 14,
+      "alarm_frames": 0,
+      "alarm_ratio": 0.0,
+      "final_reason": "runners=0 < 2 (single or no runner is not an alarm)",
+      "shots": [
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\group_flee_umn_umn_08_indoor_flee_f0.jpg",
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\group_flee_umn_umn_08_indoor_flee_f30.jpg",
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\group_flee_umn_umn_08_indoor_flee_f60.jpg",
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\group_flee_umn_umn_08_indoor_flee_f90.jpg"
+      ],
+      "would_alarm": false,
+      "clip_id": "umn_08_indoor_flee",
+      "clip_label": "group_flee",
+      "expected_alarm": true
+    },
+    "single_hurry_glass_reflection": {
+      "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\pexels_7651615_single_hurry\\pexels_7651615_single_hurry.mp4",
+      "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_hurry_pexels_7651615_single_hurry.mp4",
+      "n_frames": 324,
+      "fps": 30.0,
+      "max_people": 4,
+      "alarm_frames": 135,
+      "alarm_ratio": 0.4166666666666667,
+      "final_reason": "runners=0 < 2 (single or no runner is not an alarm)",
+      "shots": [
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_hurry_pexels_7651615_single_hurry_f0.jpg",
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_hurry_pexels_7651615_single_hurry_f30.jpg",
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_hurry_pexels_7651615_single_hurry_f60.jpg",
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_hurry_pexels_7651615_single_hurry_f90.jpg"
+      ],
+      "would_alarm": true,
+      "clip_id": "pexels_7651615_single_hurry",
+      "clip_label": "single_hurry",
+      "expected_alarm": false
+    },
+    "single_walk_door_after_fix": {
+      "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\val\\pexels_14569532_single_walk\\pexels_14569532_single_walk.mp4",
+      "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_walk_door_pexels_14569532_single_walk.mp4",
+      "n_frames": 282,
+      "fps": 59.94,
+      "max_people": 2,
+      "alarm_frames": 0,
+      "alarm_ratio": 0.0,
+      "final_reason": "runners=0 < 2 (single or no runner is not an alarm)",
+      "shots": [
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_walk_door_pexels_14569532_single_walk_f0.jpg",
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_walk_door_pexels_14569532_single_walk_f59.jpg",
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_walk_door_pexels_14569532_single_walk_f119.jpg",
+        "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\qualitative\\single_walk_door_pexels_14569532_single_walk_f179.jpg"
+      ],
+      "would_alarm": false,
+      "clip_id": "pexels_14569532_single_walk",
+      "clip_label": "single_walk",
+      "expected_alarm": false
+    }
+  },
+  "first_pass_file": "logs/qualitative_tests_firstpass.json"
+}

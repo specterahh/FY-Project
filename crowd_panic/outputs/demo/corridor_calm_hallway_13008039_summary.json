@@ -1,0 +1,17 @@
+{
+  "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\hallway_13008039-hd_1920_1080_24fps\\hallway_13008039-hd_1920_1080_24fps.mp4",
+  "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\corridor_calm_hallway_13008039.mp4",
+  "n_frames": 480,
+  "fps": 23.976,
+  "max_people": 1,
+  "alarm_frames": 0,
+  "alarm_ratio": 0.0,
+  "final_reason": "runners=0 < 2 (single or no runner is not an alarm)",
+  "shots": [
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\corridor_calm_hallway_13008039_f0.jpg",
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\corridor_calm_hallway_13008039_f23.jpg",
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\corridor_calm_hallway_13008039_f47.jpg",
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\corridor_calm_hallway_13008039_f71.jpg"
+  ],
+  "would_alarm": false
+}

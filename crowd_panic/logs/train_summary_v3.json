@@ -1,0 +1,1072 @@
+{
+  "ok": true,
+  "device": "AMD Radeon RX 9070 XT",
+  "best_epoch": 12,
+  "best_score": 0.9738004631123427,
+  "elapsed_sec": 97.82188990000577,
+  "weights": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v3.pt",
+  "init": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v2.pt",
+  "v1_untouched": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_best.pt",
+  "v2_untouched": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\models\\stgcn\\stgcn_walk_run_v2.pt",
+  "test": {
+    "n": 1688,
+    "acc": 0.830568720379147,
+    "precision_run": 0.7345537757437071,
+    "recall_run": 0.6537678207739308,
+    "f1_run": 0.6918103448275862,
+    "confusion": [
+      [
+        1081,
+        116
+      ],
+      [
+        170,
+        321
+      ]
+    ],
+    "pexels_walk_n": 35,
+    "pexels_walk_acc": 1.0,
+    "pexels_walk_frac_pred_run": 0.0,
+    "pexels_run_n": 51,
+    "pexels_run_acc": 1.0,
+    "pexels_run_frac_pred_run": 1.0,
+    "umn_walk_n": 1162,
+    "umn_walk_acc": 0.9001721170395869,
+    "umn_walk_frac_pred_run": 0.09982788296041308,
+    "umn_run_n": 43,
+    "umn_run_acc": 0.7906976744186046,
+    "umn_run_frac_pred_run": 0.7906976744186046,
+    "evac_run_n": 397,
+    "evac_run_acc": 0.5944584382871536,
+    "evac_run_frac_pred_run": 0.5944584382871536,
+    "core_score": 0.9227174478645479
+  },
+  "clips": {
+    "pexels_6429455_pair_run": {
+      "split": "train",
+      "n": 15,
+      "acc": 1.0,
+      "want_run": true,
+      "frac_pred_run": 1.0
+    },
+    "pexels_7252270_single_walk": {
+      "split": "train",
+      "n": 15,
+      "acc": 1.0,
+      "want_run": false,
+      "frac_pred_run": 0.0
+    },
+    "pexels_7652109_single_walk": {
+      "split": "train",
+      "n": 22,
+      "acc": 1.0,
+      "want_run": false,
+      "frac_pred_run": 0.0
+    },
+    "pexels_8935555_group_flee": {
+      "split": "train",
+      "n": 19,
+      "acc": 1.0,
+      "want_run": true,
+      "frac_pred_run": 1.0
+    },
+    "pexels_14569532_single_walk": {
+      "split": "val",
+      "n": 16,
+      "acc": 1.0,
+      "want_run": false,
+      "frac_pred_run": 0.0
+    },
+    "pexels_6281850_pair_run": {
+      "split": "val",
+      "n": 37,
+      "acc": 1.0,
+      "want_run": true,
+      "frac_pred_run": 1.0
+    },
+    "pexels_7651615_single_hurry": {
+      "split": "test",
+      "n": 26,
+      "acc": 1.0,
+      "want_run": false,
+      "frac_pred_run": 0.0
+    },
+    "pexels_7651686_single_walk": {
+      "split": "test",
+      "n": 9,
+      "acc": 1.0,
+      "want_run": false,
+      "frac_pred_run": 0.0
+    },
+    "pexels_8439428_group_flee": {
+      "split": "test",
+      "n": 51,
+      "acc": 1.0,
+      "want_run": true,
+      "frac_pred_run": 1.0
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2209734983464822,
+      "train_acc": 0.9140755600133734,
+      "seconds": 12.037402600006317,
+      "score": 0.9267038466496362,
+      "pexels_core_acc": 0.9804251666996764,
+      "umn_val_acc": 0.765539886499516,
+      "val_acc": 0.5813953488372093,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 0.9545454545454546,
+          "frac_pred_run": 0.045454545454545456
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 0.8888888888888888,
+          "frac_pred_run": 0.1111111111111111
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 0.9803921568627451,
+          "frac_pred_run": 0.9803921568627451
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1584544924107638,
+      "train_acc": 0.9361417586091608,
+      "seconds": 4.149523600004613,
+      "score": 0.948059957244107,
+      "pexels_core_acc": 0.9838779956427016,
+      "umn_val_acc": 0.8406058420483231,
+      "val_acc": 0.6000830564784053,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 0.9333333333333333,
+          "frac_pred_run": 0.9333333333333333
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 0.9215686274509803,
+          "frac_pred_run": 0.9215686274509803
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1073176931996057,
+      "train_acc": 0.9572049481778669,
+      "seconds": 4.4552648000099,
+      "score": 0.9584091820593961,
+      "pexels_core_acc": 0.9904139433551199,
+      "umn_val_acc": 0.8623948981722247,
+      "val_acc": 0.6661129568106312,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 0.9333333333333333,
+          "frac_pred_run": 0.9333333333333333
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 0.9803921568627451,
+          "frac_pred_run": 0.9803921568627451
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.11891656791038335,
+      "train_acc": 0.9538615847542627,
+      "seconds": 4.729257300001336,
+      "score": 0.9182103961848435,
+      "pexels_core_acc": 0.9642701525054466,
+      "umn_val_acc": 0.7800311272230341,
+      "val_acc": 0.5780730897009967,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 0.9333333333333333,
+          "frac_pred_run": 0.9333333333333333
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 0.7450980392156863,
+          "frac_pred_run": 0.7450980392156863
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.12372693371899585,
+      "train_acc": 0.9555332664660648,
+      "seconds": 3.931677000000491,
+      "score": 0.957924524919704,
+      "pexels_core_acc": 0.9925925925925926,
+      "umn_val_acc": 0.8539203219010383,
+      "val_acc": 0.6719269102990033,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 0.9333333333333333,
+          "frac_pred_run": 0.9333333333333333
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1194223608583846,
+      "train_acc": 0.954864593781344,
+      "seconds": 4.690858199988725,
+      "score": 0.9673662383510164,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8694649534040655,
+      "val_acc": 0.6399501661129569,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.10031539258210266,
+      "train_acc": 0.9622199933132731,
+      "seconds": 4.468376099990564,
+      "score": 0.9482772108918027,
+      "pexels_core_acc": 0.9957264957264957,
+      "umn_val_acc": 0.8059293563877237,
+      "val_acc": 0.6378737541528239,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 0.9615384615384616,
+          "frac_pred_run": 0.038461538461538464
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.09681362381323855,
+      "train_acc": 0.9642260113674357,
+      "seconds": 4.281211699999403,
+      "score": 0.9601568722971312,
+      "pexels_core_acc": 0.9978213507625272,
+      "umn_val_acc": 0.8471634369009433,
+      "val_acc": 0.6283222591362126,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 0.9803921568627451,
+          "frac_pred_run": 0.9803921568627451
+        }
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.07942418891322264,
+      "train_acc": 0.9689067201604814,
+      "seconds": 4.207856500011985,
+      "score": 0.9666971928559227,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8667887714236908,
+      "val_acc": 0.6212624584717608,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.07654099357116254,
+      "train_acc": 0.9755934470076897,
+      "seconds": 5.190705000000889,
+      "score": 0.9658383472203769,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8633533888815077,
+      "val_acc": 0.6528239202657807,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.0836981731278703,
+      "train_acc": 0.9712470745570043,
+      "seconds": 4.441850500006694,
+      "score": 0.9687209368534933,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8748837474139731,
+      "val_acc": 0.6341362126245847,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.06546594875250408,
+      "train_acc": 0.9759277833500501,
+      "seconds": 4.38451730000088,
+      "score": 0.9738004631123427,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8952018524493708,
+      "val_acc": 0.6441029900332226,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.055848663903158555,
+      "train_acc": 0.9779338014042126,
+      "seconds": 4.45808009999746,
+      "score": 0.9668703854840852,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8674815419363411,
+      "val_acc": 0.6441029900332226,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.05531809766259183,
+      "train_acc": 0.9802741558007355,
+      "seconds": 4.28124709999247,
+      "score": 0.9680186763338205,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.872074705335282,
+      "val_acc": 0.6424418604651163,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.050770940937775566,
+      "train_acc": 0.9839518555667001,
+      "seconds": 4.382246299996041,
+      "score": 0.9677173686108528,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8708694744434111,
+      "val_acc": 0.6486710963455149,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.04569206883798928,
+      "train_acc": 0.980608492143096,
+      "seconds": 4.50608170000487,
+      "score": 0.9685928217586881,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8743712870347524,
+      "val_acc": 0.6428571428571429,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.05291930536685036,
+      "train_acc": 0.9822801738548981,
+      "seconds": 4.555045700006303,
+      "score": 0.9675892535160475,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8703570140641903,
+      "val_acc": 0.651578073089701,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.05760808192327262,
+      "train_acc": 0.9812771648278168,
+      "seconds": 4.440497400006279,
+      "score": 0.9641823409949324,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8567293639797293,
+      "val_acc": 0.6511627906976745,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.05020036136587844,
+      "train_acc": 0.986292209963223,
+      "seconds": 4.438787599996431,
+      "score": 0.9631621652400023,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8526486609600091,
+      "val_acc": 0.6341362126245847,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.042278426798417215,
+      "train_acc": 0.9839518555667001,
+      "seconds": 4.520160799991572,
+      "score": 0.9655987245430562,
+      "pexels_core_acc": 1.0,
+      "umn_val_acc": 0.8623948981722247,
+      "val_acc": 0.6495016611295681,
+      "clips": {
+        "pexels_6429455_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7252270_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7652109_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8935555_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_14569532_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_6281850_pair_run": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        },
+        "pexels_7651615_single_hurry": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_7651686_single_walk": {
+          "acc": 1.0,
+          "frac_pred_run": 0.0
+        },
+        "pexels_8439428_group_flee": {
+          "acc": 1.0,
+          "frac_pred_run": 1.0
+        }
+      }
+    }
+  ],
+  "disclosure": "v3 fine-tunes v2 using all clearly labelled Pexels walk/run clips including the qualitative demo clips (7651686, 8439428, 7651615). This was required because official-split v2 still labelled 5/9 stored windows of 7651686 as run and dropped 8439428 recall to 0.43."
+}

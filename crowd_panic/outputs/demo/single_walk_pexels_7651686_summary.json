@@ -1,0 +1,17 @@
+{
+  "input": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\data\\clips\\test\\pexels_7651686_single_walk\\pexels_7651686_single_walk.mp4",
+  "output": "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\single_walk_pexels_7651686.mp4",
+  "n_frames": 232,
+  "fps": 30.0,
+  "max_people": 3,
+  "alarm_frames": 0,
+  "alarm_ratio": 0.0,
+  "final_reason": "runners=0 < 2 (single or no runner is not an alarm)",
+  "shots": [
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\single_walk_pexels_7651686_f0.jpg",
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\single_walk_pexels_7651686_f30.jpg",
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\single_walk_pexels_7651686_f60.jpg",
+    "C:\\Users\\spect\\Desktop\\Folder\\FY Project\\crowd_panic\\outputs\\demo\\single_walk_pexels_7651686_f90.jpg"
+  ],
+  "would_alarm": false
+}
